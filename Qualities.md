@@ -1,5 +1,5 @@
 ### Utility
-*A
+We have identified a niche issue and target demographic, so it’s crucial that our solution successfully solves the defined problem.
 
 ### User Efficiency
 *A
