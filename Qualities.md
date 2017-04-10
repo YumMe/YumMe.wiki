@@ -1,38 +1,29 @@
-**** Utility
-* 
+****Utility
+*A
 
-**** User Efficiency
-* 
+****User Efficiency
+*A
 
-**** Learnability
-* 
+****Learnability
+*A
 
-**** Reliability
-* 
+****Reliability
+*A
 
-**** Accessibility
-* 
+****Accessibility
+*A
 
-**** Correctness
-* 
+****Correctness
+*A
 
-**** Performance
-* 
+****Performance
+*A
 
-**** Portability
-* 
+****Portability
+*A
 
-**** Verifiability
-* 
+****Verifiability
+*A
 
-**** Maintainability
-* 
-
-****
-* 
-
-****
-* 
-
-****
-* 
+****Maintainability
+*A
